@@ -18,7 +18,7 @@ The docs are split into three top-level areas:
 
 ---
 
-<!-- AUTO-GENERATED:START -- rewritten by scripts/refresh_doc_map.py on 2026-11-09. Do not edit by hand. -->
+<!-- AUTO-GENERATED:START -- rewritten by scripts/refresh_doc_map.py on 2026-12-14. Do not edit by hand. -->
 
 ## 1. API (general)
 
@@ -116,6 +116,11 @@ The docs are split into three top-level areas:
 | Get project details | https://seranking.com/api/se-visible/projects#get-project-details |
 | Update tracking settings | https://seranking.com/api/se-visible/projects#update-tracking-settings |
 | Delete a project | https://seranking.com/api/se-visible/projects#delete-a-project |
+| Project setup | https://seranking.com/api/se-visible/project-setup/ |
+| Start a project setup | https://seranking.com/api/se-visible/project-setup#start-a-project-setup |
+| Read a project setup | https://seranking.com/api/se-visible/project-setup#read-a-project-setup |
+| Confirm the brand context | https://seranking.com/api/se-visible/project-setup#confirm-the-brand-context |
+| Finish the setup | https://seranking.com/api/se-visible/project-setup#finish-the-setup |
 | Locations | https://seranking.com/api/se-visible/locations/ |
 | List project locations | https://seranking.com/api/se-visible/locations#list-project-locations |
 | Add a location | https://seranking.com/api/se-visible/locations#add-a-location |
@@ -153,6 +158,13 @@ The docs are split into three top-level areas:
 | Sources | https://seranking.com/api/se-visible/sources/ |
 | Get project sources | https://seranking.com/api/se-visible/sources#get-project-sources |
 | Get aggregated source metrics | https://seranking.com/api/se-visible/sources#get-aggregated-source-metrics |
+| Channels | https://seranking.com/api/se-visible/channels/ |
+| List channel owners | https://seranking.com/api/se-visible/channels#list-channel-owners |
+| Create a channel owner | https://seranking.com/api/se-visible/channels#create-a-channel-owner |
+| Update a channel owner | https://seranking.com/api/se-visible/channels#update-a-channel-owner |
+| Delete a channel owner | https://seranking.com/api/se-visible/channels#delete-a-channel-owner |
+| Add a channel | https://seranking.com/api/se-visible/channels#add-a-channel |
+| Remove a channel | https://seranking.com/api/se-visible/channels#remove-a-channel |
 | Reference | https://seranking.com/api/se-visible/reference/ |
 | AI models | https://seranking.com/api/se-visible/reference#ai-models |
 | Sentiment | https://seranking.com/api/se-visible/reference#sentiment |
